@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#F7F8F5"/>
+<text x="56" y="70" font-family="Microsoft YaHei,sans-serif" font-size="30" fill="#20312E">业务员工作台 · 虚构界面线框</text>
+<rect x="55" y="105" width="1330" height="68" rx="10" fill="#176B5B"/>
+<text x="80" y="150" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#FFFFFF">线索</text>
+<text x="330" y="150" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#FFFFFF">漏斗</text>
+<text x="580" y="150" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#FFFFFF">报价合同</text>
+<text x="830" y="150" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#FFFFFF">房态</text>
+<text x="1080" y="150" font-family="Microsoft YaHei,sans-serif" font-size="23" fill="#FFFFFF">业绩</text>
+<rect x="55" y="205" width="1330" height="620" rx="12" fill="#FFFFFF" stroke="#D8DFD9" stroke-width="2"/>
+<text x="90" y="258" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#20312E">线索列表 / 楼层房态示意</text>
+<rect x="90" y="310" width="1250" height="62" fill="#F7F8F5" stroke="#D8DFD9"/>
+<text x="115" y="349" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#66736F">线索编号</text>
+<text x="470" y="349" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#20312E">虚构记录</text>
+<rect x="90" y="392" width="1250" height="62" fill="#F7F8F5" stroke="#D8DFD9"/>
+<text x="115" y="431" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#66736F">来源</text>
+<text x="470" y="431" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#20312E">官网参观预约</text>
+<rect x="90" y="474" width="1250" height="62" fill="#F7F8F5" stroke="#D8DFD9"/>
+<text x="115" y="513" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#66736F">状态</text>
+<text x="470" y="513" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#20312E">已预约参观</text>
+<rect x="90" y="556" width="1250" height="62" fill="#F7F8F5" stroke="#D8DFD9"/>
+<text x="115" y="595" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#66736F">负责人</text>
+<text x="470" y="595" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#20312E">顾问 A（虚构）</text>
+<rect x="90" y="638" width="1250" height="62" fill="#F7F8F5" stroke="#D8DFD9"/>
+<text x="115" y="677" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#66736F">下一步</text>
+<text x="470" y="677" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#20312E">确认参观时间</text>
+<text x="90" y="775" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#66736F">线框不连接真实系统；无真实客户或经营数据</text></svg>
