@@ -4,8 +4,8 @@ from pptx import Presentation
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-DECK = ROOT / 'deliverables' / '招商顾问培训课件.pptx'
-PDF = ROOT / 'deliverables' / '招商顾问培训课件.pdf'
+DECK = ROOT / 'deliverables' / 'advisor-training-deck.pptx'
+PDF = ROOT / 'deliverables' / 'advisor-training-deck.pdf'
 SVG = ROOT / 'deliverables' / 'wireframe.svg'
 
 

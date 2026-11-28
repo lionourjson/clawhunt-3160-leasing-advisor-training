@@ -4,8 +4,8 @@
 
 ## 文件
 
-- `deliverables/招商顾问培训课件.pptx`：可编辑课件，每页含讲师备注。
-- `deliverables/招商顾问培训课件.pdf`：由同一 PPTX 导出的阅读版，页码顺序对应。
+- `deliverables/advisor-training-deck.pptx`：可编辑课件，每页含讲师备注。
+- `deliverables/advisor-training-deck.pdf`：由同一 PPTX 导出的阅读版，页码顺序对应。
 - `deliverables/wireframe.svg`：可编辑的工作台界面线框源文件。
 - `generate.py`：用于生成 PPTX 与 SVG 的脚本。
 - `tests/test_deliverables.py`：覆盖页数、备注、状态来源、流程规则、PDF 对应、金额示例和线框标签。
@@ -28,7 +28,7 @@ python generate.py
 PDF 由 LibreOffice 从生成的 PPTX 导出，确保分页与课件一致：
 
 ```sh
-libreoffice --headless --convert-to pdf --outdir deliverables deliverables/招商顾问培训课件.pptx
+libreoffice --headless --convert-to pdf --outdir deliverables deliverables/advisor-training-deck.pptx
 ```
 
 运行完整测试：

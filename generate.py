@@ -118,7 +118,7 @@ for idx,(title,sub,body,note,chapter) in enumerate(slides,1):
         textbox(sl,body,.86,5.15,11.6,.92,14,INK)
         textbox(sl,'虚构业务演练 · 界面为线框示意',.86,6.25,7,.28,10,MUTED)
     sl.notes_slide.notes_text_frame.text=note
-prs.save(OUT/'招商顾问培训课件.pptx')
+prs.save(OUT/'advisor-training-deck.pptx')
 # Editable wireframe source; simple SVG makes all UI labels and geometry directly editable.
 svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">','<rect width="1440" height="900" fill="#F7F8F5"/>','<text x="56" y="70" font-family="Microsoft YaHei,sans-serif" font-size="30" fill="#20312E">业务员工作台 · 虚构界面线框</text>']
 svg.append('<rect x="55" y="105" width="1330" height="68" rx="10" fill="#176B5B"/>')
